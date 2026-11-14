@@ -24,17 +24,17 @@ Relaciona cada acrónimo o tecnología con su nombre completo.
 
 Une cada afirmación con la THD correspondiente.
 
-| Nº | Situación                                                                                            | THD |
-| -- | ---------------------------------------------------------------------------------------------------- | --- |
-| 1  | Un script lee correos, descarga PDFs y extrae datos para rellenar un ERP.                            |     |
-| 2  | Tres empresas comparten un registro de certificados académicos sin confiar en una autoridad central. |     |
-| 3  | Una consultora audita aplicaciones web y hace pruebas de penetración.                                |     |
-| 4  | Una startup lanza su producto sin comprar servidores propios.                                        |     |
-| 5  | Un almacén imprime la pieza exacta de una máquina cuando esta se rompe.                              |     |
-| 6  | Una consultora forma equipos de ciberseguridad en simulaciones inmersivas.                           |     |
-| 7  | Un sistema de analítica de logs detecta patrones de ataque en millones de eventos por segundo.       |     |
-| 8  | Sensores en una planta envían datos de temperatura a una plataforma en la nube.                      |     |
-| 9  | Un asistente virtual resuelve dudas frecuentes de una app.                                           |     |
+| Nº | Situación | THD |
+| -- |---------- | --- |
+| 1  | Un script lee correos, descarga PDFs y extrae datos para rellenar un ERP. | RPA |
+| 2  | Tres empresas comparten un registro de certificados académicos sin confiar en una autoridad central. | Blockchain |
+| 3  | Una consultora audita aplicaciones web y hace pruebas de penetración. | Ciberseguridad |
+| 4  | Una startup lanza su producto sin comprar servidores propios. | Cloud |
+| 5  | Un almacén imprime la pieza exacta de una máquina cuando esta se rompe. | Fabricación aditiva |
+| 6  | Una consultora forma equipos de ciberseguridad en simulaciones inmersivas. | AV/VR |
+| 7  | Un sistema de analítica de logs detecta patrones de ataque en millones de eventos por segundo. |  Big Data   |
+| 8  | Sensores en una planta envían datos de temperatura a una plataforma en la nube. | IoT |
+| 9  | Un asistente virtual resuelve dudas frecuentes de una app. | IA |
 
 ## **EC3.3 — ¿Qué THD resuelve qué problema de negocio? (b)**
 
