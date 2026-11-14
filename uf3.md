@@ -106,10 +106,10 @@ Rellena la tabla con **al menos 4 filas** y justifica brevemente.
 
 | THD | Mejora IT | Mejora OT |
 | --- | --------- | --------- |
-|     |           |           |
-|     |           |           |
-|     |           |           |
-|     |           |           |
+| IA | Predice la demanda y ayuda a tomar decisiones basadas en datos. | Utiliza visión artificial para detectar defectos y mejorar la calidad del producto. |
+| IoT | Recoge datos de sensores para conocer el estado de los productos. | Monitoriza las máquinas y los procesos de producción mediante sensores. |
+| Big Data | Analiza las ventas para conocer tendencias y mejorar la planificación. | Analiza los datos de producción para mejorar la calidad y detectar problemas. |
+| Cloud | Permite utilizar el ERP y compartir información desde diferentes ubicaciones. | Permite monitorizar las instalaciones industriales de forma remota. |
 
 ## **EC3.8 — Diseño de una consultora IT (r)**
 
