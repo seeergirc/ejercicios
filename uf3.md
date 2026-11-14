@@ -86,15 +86,15 @@ Rellena esta matriz marcando con una cruz si la THD afecta a la parte de negocio
 
 | THD                 | Negocio | Planta | Ambas |
 | ------------------- | ------- | ------ | ----- |
-| IoT                 |         |        |       |
-| Big Data            |         |        |       |
-| IA                  |         |        |       |
-| Cloud               |         |        |       |
-| Ciberseguridad      |         |        |       |
-| Blockchain          |         |        |       |
-| RPA                 |         |        |       |
-| Fabricación aditiva |         |        |       |
-| AR/VR               |         |        |       |
+| IoT                 |         |        | **X** |
+| Big Data            |         |        | **X** |
+| IA                  |         |        | **X** |
+| Cloud               |         |        | **X** |
+| Ciberseguridad      |         |        | **X** |
+| Blockchain          |         |        | **X** |
+| RPA                 |         |        | **X** |
+| Fabricación aditiva |         |        | **X** |
+| AR/VR               |         |        | **X** |
 
 ## **EC3.7 — Mejoras IT y OT gracias a las THD (r)**
 
