@@ -60,10 +60,10 @@ Elige **3 THD** y explica cómo cada una contribuye a la sostenibilidad en una e
 Para cada THD, da un ejemplo concreto y evita generalidades.
 
 | THD | Cómo contribuye a la sostenibilidad | Ejemplo concreto en una empresa TIC |
-| --- | ----------------------------------- | ----------------------------------- |
-| 1.  |                                     |                                     |
-| 2.  |                                     |                                     |
-| 3.  |                                     |                                     |
+| --- | ----------------------------------- |----------------------- |
+| IoT | Optimiza el consumo de agua, electricidad y gas mediante sensores. | Una empresa instala sensores en sus oficinas para controlar la iluminación y reducir el consumo eléctrico. |
+| Cloud | Permite compartir recursos informáticos entre diferentes empresas en lugar de mantener servidores sin aprovechar al máximo | Una empresa de software aloja sus aplicaciones en un servidor cloud compartido en lugar de mantener un CPD propio. |
+| AV/RV | Reduce los desplazamientos mediante formación y reuniones en entornos virtuales. | Una empresa TIC forma a sus técnicos mediante realidad virtual sin necesidad de viajar a otras instalaciones. |
 
 ## **EC3.5 — Nuevos mercados generados por las THD (m)**
 
