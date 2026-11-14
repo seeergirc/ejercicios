@@ -40,14 +40,14 @@ Une cada afirmación con la THD correspondiente.
 
 Para cada uno de estos problemas de una empresa del sector TIC, propón una THD que dé respuesta y justifícala en una frase.
 
-| Problema de negocio                                                          | THD propuesta | Justificación |
-| ---------------------------------------------------------------------------- | ------------- | ------------- |
-| Tenemos millones de logs pero no sacamos conclusiones operativas.            |               |               |
-| El soporte técnico pierde demasiadas horas en preguntas repetitivas.         |               |               |
-| Debemos garantizar que un certificado digital que emitimos no se falsifique. |               |               |
-| Queremos ofrecer un producto sin invertir en CPD propio.                     |               |               |
-| Queremos analizar imágenes de productos para detectar defectos visuales.     |               |               |
-| Queremos simular entornos industriales para formar personal técnico.         |               |               |
+| Problema de negocio | THD propuesta | Justificación |
+|------------------- | ------------- | ------------- |
+| Tenemos millones de logs pero no sacamos conclusiones operativas. | Big Data | Permite almacenar, procesar y analizar grandes cantidades de datos para encontrar patrones. |
+| El soporte técnico pierde demasiadas horas en preguntas repetitivas. | IA | Un asistente virtual puede responder automáticamente a las preguntas frecuentes. |
+| Debemos garantizar que un certificado digital que emitimos no se falsifique. | Blockchain | Permite almacenar certificados en un registro distribuido e inmutable que se puede verificar. |
+| Queremos ofrecer un producto sin invertir en CPD propio. | Cloud | Permite utilizar servidores y recursos informáticos de centros de datos externos pagando por su uso. |
+| Queremos analizar imágenes de productos para detectar defectos visuales. | IA | Permite reconocer imágenes y detectar defectos automáticamente. |
+| Queremos simular entornos industriales para formar personal técnico. | AV/RV | Permite crear simulaciones virtuales y entornos inmersivos. |
 
 ## **EC3.4 — THD y sostenibilidad (m)**
 
