@@ -77,8 +77,8 @@ Para cada uno indica:
 
 | Nombre del mercado / perfil | THD que lo ha hecho posible | Ejemplo de actores en el mercado TIC catalán / español |
 | --------------------------- | --------------------------- | ------------------------------------------------------ |
-| 1.                          |                             |                                                        |
-| 2.                          |                             |                                                        |
+| Mercado de plataformas IoT y dispositivos conectados. | IoT | Libelium |
+| Mercado de proveedores de servicios Cloud. | Cloud | AWS, Microsoft Azure y Google Cloud. |
 
 ## **EC3.6 — Parte de negocio vs. parte de planta (m)**
 
