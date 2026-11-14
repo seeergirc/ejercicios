@@ -117,9 +117,31 @@ Estás a punto de montar una consultora IT de 8 personas. Tienes un presupuesto 
 
 Argumenta:
 
-1. Qué 3 THD eliges.
-2. Por qué.
-3. Qué nuevo producto o servicio saldría de ello.
+**1. Qué 3 THD eliges.**
+
+- Inteligencia artificial (IA).
+- Cloud.
+- Ciberseguridad.
+
+**2. Por qué.**
+
+- **IA**: permite desarrollar asistentes virtuales, analizar datos y automatizar tareas inteligentes.
+
+- **Cloud:** permite ofrecer aplicaciones y servicios sin necesidad de comprar y mantener servidores propios.
+
+- **Ciberseguridad:** permite proteger los sistemas, redes y datos frente a ataques informáticos.
+
+**3. Qué nuevo producto o servicio saldría de ello.**
+
+Saldría una plataforma de gestión empresarial inteligente en la nube.
+
+Sus características serían:
+
+**1.** Utilizaría IA para analizar los datos de la empresa y realizar predicciones.
+
+**2.** Estaría alojada en Cloud para que los trabajadores pudieran acceder desde diferentes ubicaciones.
+
+**3.** Incorporaría ciberseguridad para proteger los datos y controlar los accesos.
 
 *No hay respuesta única; se valora la argumentación.*
 
