@@ -76,3 +76,13 @@ Completa esta tabla poniendo cada actividad en el nivel correcto (cloud, edge, f
 | Filtrado de una lectura de temperatura dentro del propio sensor. | Mist | El procesamiento se realiza directamente en el sensor. |
 | Entrenamiento de un modelo de IA con 1 año de datos. | Cloud | Necesita una gran capacidad de almacenamiento y procesamiento. |
 | Pasarela entre dispositivos dentro de un clúster de dispositivos IoT. | Fog | Coordina y gestiona la comunicación entre varios dispositivos cercanos. |
+
+## **EC4.7 Ventajas de la cloud en sistemas conectados**
+
+> La empresa IoT Broker SL gestiona 100.000 sensores distribuidos por toda Europa. Al migrar su plataforma a una cloud pública puede obtener estas ventajas:
+
+1. **Escalabilidad:** puede aumentar o reducir los recursos según la cantidad de sensores conectados.
+2. **Elasticidad:** permite responder automáticamente a los picos repentinos de datos cuando miles de sensores envían información al mismo tiempo.
+3. **Ahorro económico:** no necesita comprar y mantener servidores físicos propios. Paga por los recursos que utiliza.
+4. **Disponibilidad:** puede distribuir sus servicios en diferentes centros de datos para reducir el riesgo de interrupciones.
+5. **Acceso desde cualquier lugar:** permite consultar y gestionar los datos de los sensores desde diferentes ubicaciones de Europa mediante Internet.
