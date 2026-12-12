@@ -39,3 +39,12 @@
 | IaaS | Sistema operativo, aplicaciones, datos y configuraciones. | Servidores físicos, almacenamiento, red y virtualización. |
 | PaaS | Aplicaciones y datos. | Servidores, sistema operativo, redes, almacenamiento y entorno de ejecución. |
 | SaaS | Configuración del servicio y sus propios datos. | Aplicación, sistema operativo, servidores, almacenamiento y mantenimiento. |
+
+## **EC4.4 Funciones principales de la cloud**
+
+| Función | Ejemplo |
+|---------|---------|
+| 1. Procesamiento de datos | AWS Lambda |
+| 2. Intercambio de información | CloudFront CDN |
+| 3. Ejecución de aplicaciones | Amazon EC2 |
+| 4. Almacenamiento | Amazon S3 |
