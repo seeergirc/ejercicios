@@ -86,3 +86,92 @@ Completa esta tabla poniendo cada actividad en el nivel correcto (cloud, edge, f
 3. **Ahorro económico:** no necesita comprar y mantener servidores físicos propios. Paga por los recursos que utiliza.
 4. **Disponibilidad:** puede distribuir sus servicios en diferentes centros de datos para reducir el riesgo de interrupciones.
 5. **Acceso desde cualquier lugar:** permite consultar y gestionar los datos de los sensores desde diferentes ubicaciones de Europa mediante Internet.
+
+## **EC4.8 Arquitectura híbrida para una consultora IT**
+
+>Una consultora IT de 80 personas quiere montar una plataforma de monitorización remota para clientes industriales con requisitos variados (algunos quieren datos en la UE, otros no; algunos requieren latencia muy baja, otros no).
+
+Para ello, utilizaría una arquitectura híbrida que combine Edge, Fog, Cloud pública y Cloud privada.
+
+### **1. ¿Dónde va cada componente?**
+
+- **Edge:** se instala en los sensores y máquinas industriales de cada cliente. Procesa los datos que necesitan respuestas inmediatas.
+- **Fog:** se instala en pasarelas o servidores locales de cada fábrica. Recoge los datos de varios dispositivos, los agrupa y filtra.
+- **Cloud pública:** se utiliza para clientes que no tienen requisitos especiales de privacidad o ubicación. También permite escalar los recursos cuando aumenta el volumen de datos.
+- **Cloud privada:** se utiliza para clientes que necesitan mayor control sobre sus datos o requisitos específicos de seguridad y residencia. Puede alojarse en infraestructura ubicada en la UE.
+
+### **2. ¿Qué datos viajan entre capas?**
+
+- **Edge -> Fog:** lecturas de sensores, alertas y datos procesados localmente.
+- **Fog -> Cloud:** datos agrupados, estadísticas y eventos importantes.
+- **Cloud -> Fog -> Edge:** configuraciones, actualizaciones y órdenes de monitorización.
+- **Cloud pública <-> Cloud privada:** únicamente información autorizada y necesaria para los servicios compartidos.
+
+### **3. ¿Qué ventajas obtenemos de la combinación?**
+
+- **Menor latencia:** Edge permite responder rápidamente a los eventos importantes.
+- **Mayor seguridad:** los datos sensibles pueden permanecer en la infraestructura privada.
+- **Flexibilidad:** cada cliente puede utilizar la infraestructura que mejor se adapte a sus necesidades.
+- **Escalabilidad:** la cloud pública permite aumentar los recursos cuando hay muchos dispositivos conectados.
+- **Menor tráfico de red:** Fog y Edge filtran y agrupan los datos antes de enviarlos a la cloud.
+
+### **4. ¿Qué riesgo principal vemos y cómo lo mitigamos?**
+
+El principal riesgo es la **seguridad y privacidad de los datos**, ya que la información de diferentes clientes circula entre varias capas y plataformas.
+
+Para mitigarlo:
+
+- Cifrar los datos durante su transmisión y almacenamiento.
+- Separar los datos de cada cliente.
+- Aplicar permisos de acceso según el usuario.
+- Mantener los datos de los clientes europeos en centros de datos de la UE cuando sea obligatorio.
+- Realizar copias de seguridad periódicas.
+
+### **Diagrama de la arquitectura**
+
+```text
+   SENSORES Y MÁQUINAS INDUSTRIALES     
+                   │                    
+                   ▼                    
+           ┌─────────────────┐          
+           │    EDGE         │          
+           │ Procesamiento   │          
+           │ en tiempo real  │          
+           │                 │          
+           └───────┬─────────┘          
+                   ▼                    
+           ┌─────────────────┐          
+           │     FOG         │          
+           │ Agrupa y filtra|│          
+           │ datos locales   │          
+           └───────┬─────────┘          
+                   │                    
+                   ▼                    
+          ┌────────────────┐            
+          │TIPO DE CLIENTE │            
+          └────────────────┘            
+         ┌───────      ──────┐          
+         │                   │          
+         ▼                   ▼          
+ ┌───────────────┐   ┌─────────────────┐
+ │ CLOUD PUBLICA │   │ CLOUD PRIVADA   │
+ │ Clientes sin  │   │ Datos sensibles │
+ │ requisitos    │   │ y datos en UE   │
+ │ especiales    │   │                 │
+ └───────────────┘   └─────────────────┘
+        ────┐         ┌────────         
+            │         │                 
+            ▼         ▼                 
+      ┌──────────────────┐              
+      │  PLATAFORMA DE   │              
+      │  MONITORIZACION  │              
+      └────────┬─────────┘              
+               │                        
+               │                        
+      ┌────────┴──────────────┐         
+      ▼                       ▼         
+┌───────────┐         ┌──────────────┐  
+│ DASHBOARD │         │ INFORMES Y   │  
+│ CLIENTES  │         │ ESTADISTICAS │  
+└───────────┘         └──────────────┘  
+```
