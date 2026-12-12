@@ -13,3 +13,22 @@
 | 7. | Microsoft 365                  |  |  | X |
 | 8. | Google App Engine              |  | X |  |
 
+## **EC4.2 Modelos de despliegue**
+
+**Diferencias entre los modelos:**
+
+- **Cloud pública:** servicios ofrecidos por un proveedor a través de Internet y compartidos entre diferentes clientes.
+- **Cloud privada:** infraestructura utilizada exclusivamente por una organización.
+- **Cloud híbrida:** combinación de cloud pública y privada que permite trabajar conjuntamente.
+- **Cloud comunitaria:** infraestructura compartida por varias organizaciones con necesidades o requisitos comunes.
+- **Multi-cloud:** utilización de servicios de varios proveedores de cloud diferentes.
+
+**Clasificación de los escenarios:**
+
+| Escenario | Modelo |
+|-----------|--------|
+| Una pyme TIC de 10 personas contrata Google Workspace. | Cloud pública |
+| Una consultoría IT aloja una aplicación en AWS para un cliente bancario europeo que obliga a mantener todos los datos en la UE. | Cloud pública     |
+| Varios hospitales públicos catalanes comparten una plataforma de gestión de pruebas médicas. | Cloud comunitaria |
+| Una empresa de SaaS distribuye su servicio entre AWS y Azure para evitar depender de un único proveedor. | Multi-cloud |
+
