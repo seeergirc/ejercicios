@@ -48,3 +48,14 @@
 | 2. Intercambio de información | CloudFront CDN |
 | 3. Ejecución de aplicaciones | Amazon EC2 |
 | 4. Almacenamiento | Amazon S3 |
+
+## **EC4.5 ¿Edge o cloud?**
+
+| Escenario  | Edge | Cloud | Justificación |
+|------------|------|-------|---------------|
+| 1. Un coche autónomo detecta un peligro inminente y debe frenar. | X |  | Necesita reaccionar inmediatamente sin depender de Internet. |
+| 2. Una web de comercio electrónico recomienda productos basándose en el historial del cliente. |  | X | Necesita procesar grandes cantidades de datos de los usuarios. |
+| 3. Gafas AR que quieren reconocer objetos en menos de 50 ms. | X |  | Necesitan una respuesta muy rápida y con poca latencia. |
+| 4. Entrenamiento mensual de un modelo de IA con datos de los últimos 30 días. |  | X | Necesita mucha capacidad de procesamiento y almacenamiento.                      |
+| 5. Sensor de una fábrica que debe filtrar lecturas normales y solo enviar alarmas. | X |  | Puede filtrar los datos localmente y enviar solamente la información importante. |
+| 6. Un dispositivo médico que debe seguir funcionando aunque la red caiga. | X |  | Debe poder funcionar localmente sin depender de una conexión a Internet. |
