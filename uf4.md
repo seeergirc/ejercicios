@@ -32,3 +32,10 @@
 | Varios hospitales públicos catalanes comparten una plataforma de gestión de pruebas médicas. | Cloud comunitaria |
 | Una empresa de SaaS distribuye su servicio entre AWS y Azure para evitar depender de un único proveedor. | Multi-cloud |
 
+## **EC4.3 ¿Qué gestiona el cliente?**
+
+| Nivel | Qué gestiona el cliente | Qué gestiona el proveedor |
+|-------|-------------------------|---------------------------|
+| IaaS | Sistema operativo, aplicaciones, datos y configuraciones. | Servidores físicos, almacenamiento, red y virtualización. |
+| PaaS | Aplicaciones y datos. | Servidores, sistema operativo, redes, almacenamiento y entorno de ejecución. |
+| SaaS | Configuración del servicio y sus propios datos. | Aplicación, sistema operativo, servidores, almacenamiento y mantenimiento. |
