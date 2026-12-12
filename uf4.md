@@ -59,3 +59,20 @@
 | 4. Entrenamiento mensual de un modelo de IA con datos de los últimos 30 días. |  | X | Necesita mucha capacidad de procesamiento y almacenamiento.                      |
 | 5. Sensor de una fábrica que debe filtrar lecturas normales y solo enviar alarmas. | X |  | Puede filtrar los datos localmente y enviar solamente la información importante. |
 | 6. Un dispositivo médico que debe seguir funcionando aunque la red caiga. | X |  | Debe poder funcionar localmente sin depender de una conexión a Internet. |
+
+## **EC4.6 Cloud vs. Edge vs. Fog vs. Mist**
+
+Lee la afirmación siguiente y responde:
+
+>"Edge, fog y mist no compiten con la cloud, sino que colaboran con ella: cada nivel se encarga de una parte del procesamiento según la latencia, el ancho de banda y la privacidad requeridas."
+
+Completa esta tabla poniendo cada actividad en el nivel correcto (cloud, edge, fog, mist) y justificando brevemente:
+
+| Actividad  | Nivel | Justificación |
+|------------|-------|---------------|
+| Control de un brazo robótico en tiempo real (ms). | Edge | Necesita procesar las órdenes cerca del dispositivo para reducir la latencia. |
+| Agregación de datos de 50 sensores de una nave industrial cada segundo. | Fog | Una pasarela local puede reunir y procesar los datos de varios sensores. |
+| Cálculo mensual de KPIs de producción de toda la planta. | Cloud | Permite almacenar y analizar grandes cantidades de datos históricos. |
+| Filtrado de una lectura de temperatura dentro del propio sensor. | Mist | El procesamiento se realiza directamente en el sensor. |
+| Entrenamiento de un modelo de IA con 1 año de datos. | Cloud | Necesita una gran capacidad de almacenamiento y procesamiento. |
+| Pasarela entre dispositivos dentro de un clúster de dispositivos IoT. | Fog | Coordina y gestiona la comunicación entre varios dispositivos cercanos. |
